@@ -1,0 +1,2 @@
+Phẫu thuật trĩ bằng laser là một trong những phương pháp can thiệp điều trị ít xâm lấn, an toàn cho người bệnh, giảm nguy cơ tai biến, biến chứng. Tùy vào mức độ bệnh và tính chất của bệnh, bác sĩ sẽ đưa ra chỉ định điều trị phù hợp nhằm nâng cao hiệu quả điều trị, tối ưu chi phí cho người bệnh.
+[https://vietcare.net.vn/phau-thuat-tri-bang-laser-co-hieu-qua-khong-co-dau-khong/](https://vietcare.net.vn/phau-thuat-tri-bang-laser-co-hieu-qua-khong-co-dau-khong/)
