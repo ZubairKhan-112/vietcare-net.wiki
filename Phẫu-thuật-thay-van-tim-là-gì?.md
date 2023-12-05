@@ -1,0 +1,4 @@
+Phẫu thuật thay van tim là phương pháp điều trị với bệnh nhân có van tim bị hẹp hoặc hở nặng, và người bệnh không đáp ứng điều trị bằng thuốc. Các trường hợp van tim bị tổn thương nặng như hẹp van, hở van hoặc vừa hẹp vừa hở van, làm ảnh hưởng đến chức năng tuần hoàn của tim. Khi đó, phẫu thuật thay van tim mới sẽ giúp giảm các triệu chứng của bệnh, ngăn ngừa các biến chứng như suy tim, rối loạn nhịp tim và giảm thiểu nguy cơ tử vong và nâng cao chất lượng cuộc sống cho người bệnh.
+
+Phẫu thuật thay van tim sẽ loại bỏ mô van tim bị tổn thương nặng, và thay thế bằng một van tim nhân tạo như van tim cơ học, van tim sinh học hoặc van tim tự thân. Tùy thuộc vào tình trạng người bệnh mà bác sĩ sẽ tư vấn và thống nhất cùng bệnh nhân để lựa chọn loại van tim thay thế phù hợp.
+[https://vietcare.net.vn/quy-trinh-va-cac-bien-chung-co-the-xay-ra/](https://vietcare.net.vn/quy-trinh-va-cac-bien-chung-co-the-xay-ra/)
