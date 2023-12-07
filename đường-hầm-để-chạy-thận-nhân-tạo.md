@@ -1,0 +1,4 @@
+
+
+Đối với bệnh nhân cần chạy thận nhân tạo, đường vào mạch máu để tiến hành lọc máu đóng vai trò quan trọng. Khi đường vào mạch máu bằng cầu nối tự thân (AVF, Arteriovenous fistula) hoặc nhân tạo (AVG, Arteriovenous graft) chưa đủ điều kiện để tiến hành chạy thận, thì kỹ thuật catheter có đường hầm chạy thận nhân tạo sẽ được thực hiện để chạy thận tạm thời. Mặc dù có thể xuất hiện các rủi ro, nhưng đây lại là đường vào tạm thời, được thiết lập nhanh, tiếp cận cấp cứu hoặc đợi cho cầu nối tự thân đủ trưởng thành.
+[https://vietcare.net.vn/ky-thuat-dat-catheter-co-duong-ham-de-chay-than-nhan-tao/](https://vietcare.net.vn/ky-thuat-dat-catheter-co-duong-ham-de-chay-than-nhan-tao/)
