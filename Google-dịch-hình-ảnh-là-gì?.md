@@ -1,0 +1,4 @@
+Google Dịch hình ảnh là một tính năng hỗ trợ đắc lực được tích hợp sẵn trong Google Dịch. Tính năng này có thể thực hiện chức năng là dịch văn bản trên nội dung hình ảnh sang ngôn ngữ theo ý muốn của người dùng.
+
+Dữ liệu đầu vào có thể là bất kỳ thể loại hình ảnh nào ở trạng thái tiêu chuẩn. Chẳng hạn, bạn có thể dịch các loại tài liệu như sách, báo, biển hiệu, bảng chỉ dẫn, ảnh chụp màn hình và nhiều phân loại khác. Để có được kết quả dịch thuật đảm bảo chính xác cao, ảnh đầu vào cần phải rõ nét và đầy đủ chi tiết. Nếu ảnh không có chữ hoặc chữ hiển thị bị mờ, thì bạn sẽ không nhận được kết quả dịch.
+[https://vietcare.net.vn/meo-dung-google-dich-hinh-anh-tren-dien-thoai-va-may-tinh-don-gian/](https://vietcare.net.vn/meo-dung-google-dich-hinh-anh-tren-dien-thoai-va-may-tinh-don-gian/)
