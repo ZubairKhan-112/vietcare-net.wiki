@@ -1,0 +1,4 @@
+Với những thao tác đơn giản trên ứng dụng Google Maps, người dùng có thể dễ dàng tìm kiếm địa chỉ cần đến.
+
+Trong một số trường hợp, ứng dụng này đã gặp lỗi, dẫn đến tình trạng chỉ đường bị sai. Tình huống này có thể do một vài nguyên nhân như: Các địa điểm có tên trùng nhau dưới đây, đơn cử muón tìm đường Quang Trung có thể là địa danh thuộc (Hà Đông, Hà Nội) nhưng quận Hoàn Kiếm cũng có phố Quang Trung. Ngoài ra, việc nhầm lẫn cũng có thể xảy ra với tên trường học, tên cửa hàng (đặc biệt với các nhà hàng, quán ăn có nhiều chi nhánh)…
+[https://vietcare.net.vn/nhung-thu-thuat-dung-google-maps-hieu-qua-tranh-bi-nham-duong/](https://vietcare.net.vn/nhung-thu-thuat-dung-google-maps-hieu-qua-tranh-bi-nham-duong/)
